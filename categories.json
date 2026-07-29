@@ -1,0 +1,122 @@
+[
+  {
+    "id": "c-cat",
+    "name": "Kedi",
+    "sortOrder": 1,
+    "parentId": null
+  },
+  {
+    "id": "c-dog",
+    "name": "Köpek",
+    "sortOrder": 2,
+    "parentId": null
+  },
+  {
+    "id": "c-bird",
+    "name": "Kuş",
+    "sortOrder": 3,
+    "parentId": null
+  },
+  {
+    "id": "c-fish",
+    "name": "Balık",
+    "sortOrder": 4,
+    "parentId": null
+  },
+  {
+    "id": "c-small",
+    "name": "Küçük Evcil",
+    "sortOrder": 5,
+    "parentId": null
+  },
+  {
+    "id": "c-cat-food",
+    "name": "Mama",
+    "sortOrder": 1,
+    "parentId": "c-cat"
+  },
+  {
+    "id": "c-cat-litter",
+    "name": "Kum",
+    "sortOrder": 2,
+    "parentId": "c-cat"
+  },
+  {
+    "id": "c-cat-toys",
+    "name": "Oyuncak",
+    "sortOrder": 3,
+    "parentId": "c-cat"
+  },
+  {
+    "id": "c-cat-dry-food",
+    "name": "Kuru Mama",
+    "sortOrder": 1,
+    "parentId": "c-cat-food"
+  },
+  {
+    "id": "c-cat-wet-food",
+    "name": "Yaş Mama",
+    "sortOrder": 2,
+    "parentId": "c-cat-food"
+  },
+  {
+    "id": "c-dog-food",
+    "name": "Mama",
+    "sortOrder": 1,
+    "parentId": "c-dog"
+  },
+  {
+    "id": "c-dog-toys",
+    "name": "Oyuncak",
+    "sortOrder": 2,
+    "parentId": "c-dog"
+  },
+  {
+    "id": "c-dog-care",
+    "name": "Bakım",
+    "sortOrder": 3,
+    "parentId": "c-dog"
+  },
+  {
+    "id": "c-dog-dry-food",
+    "name": "Kuru Mama",
+    "sortOrder": 1,
+    "parentId": "c-dog-food"
+  },
+  {
+    "id": "c-dog-wet-food",
+    "name": "Yaş Mama",
+    "sortOrder": 2,
+    "parentId": "c-dog-food"
+  },
+  {
+    "id": "c-bird-food",
+    "name": "Yem",
+    "sortOrder": 1,
+    "parentId": "c-bird"
+  },
+  {
+    "id": "c-bird-cage",
+    "name": "Kafes & Aksesuar",
+    "sortOrder": 2,
+    "parentId": "c-bird"
+  },
+  {
+    "id": "c-fish-food",
+    "name": "Balık Yemi",
+    "sortOrder": 1,
+    "parentId": "c-fish"
+  },
+  {
+    "id": "c-fish-tank",
+    "name": "Akvaryum Ekipmanı",
+    "sortOrder": 2,
+    "parentId": "c-fish"
+  },
+  {
+    "id": "c-small-food",
+    "name": "Mama",
+    "sortOrder": 1,
+    "parentId": "c-small"
+  }
+]
